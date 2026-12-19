@@ -8,8 +8,8 @@ export const offerConfig = {
   basicCheckout: "https://ggcheckout.app/checkout/v5/uj4fVpirOekIbwYhmGugkl",
   completeCheckout: "https://ggcheckout.app/checkout/v5/hvM6EZ5zF4TrU7J418GGrI",
   upgradeCheckout: "https://ggcheckout.app/checkout/v5/xXeFtgBwKld9HU7WKYyRc5",
-  countdownMinutes: 30,
-  countdownStorageKey: "atlas-pizzaiolo:offer-start:v1"
+  countdownMinutes: 80,
+  countdownStorageKey: "atlas-pizzaiolo:offer-start:v2"
 };
 export const audiences = [
   { image: "/assets/generated/pizzaiolo-iniciante.webp", title: "Pizzaiolo iniciante ou auxiliar", text: "Para quem está começando ou estudando sobre pizzas e ainda se confunde com ingredientes, sabores e montagens." },
