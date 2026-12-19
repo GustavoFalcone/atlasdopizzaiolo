@@ -1,9 +1,9 @@
 export const offerConfig = {
   name: "Atlas Visual do Pizzaiolo",
   basicPrice: "R$ 10,00",
-  completePrice: "R$ 27,90",
+  completePrice: "R$ 37,90",
   completeAnchor: "DE R$ 97,00",
-  upgradePrice: "R$ 17,90",
+  upgradePrice: "R$ 27,90",
   bonusTotal: "R$ 87,00",
   basicCheckout: "https://ggcheckout.app/checkout/v5/uj4fVpirOekIbwYhmGugkl",
   completeCheckout: "https://ggcheckout.app/checkout/v5/hvM6EZ5zF4TrU7J418GGrI",
@@ -23,11 +23,12 @@ export const bonuses = [
   { image: "/assets/bonus/bonus-03.webp", title: "+30 Desafios Visuais do Pizzaiolo", summaryTitle: "+30 DESAFIOS VISUAIS DO PIZZAIOLO", shortTitle: "+30 Desafios Visuais do Pizzaiolo", text: "Desafios ilustrados para testar seu olhar, identificar problemas e praticar a leitura visual de diferentes montagens.", summary: "Exercícios ilustrados para testar seu olhar e treinar a identificação de problemas de montagem e distribuição.", value: "R$ 17,00", icon: "eye" },
   { image: "/assets/bonus/bonus-04.webp", title: "Certificado de Conclusão", summaryTitle: "CERTIFICADO DE CONCLUSÃO", shortTitle: "Certificado de Conclusão", text: "Certificado digital para registrar a conclusão do material.", summary: "Um certificado digital de conclusão do material para registrar que você finalizou o conteúdo.", value: "R$ 20,00", icon: "certificate" }
 ];
-export const benefits = [
-  { title: "Pare de depender só da memória", text: "Quando surgir dúvida sobre um sabor, abra o mapa e confira os componentes visualmente.", icon: "memory" },
-  { title: "Entenda a estrutura da montagem", text: "Veja a pizza pronta, a anatomia em camadas e uma sequência visual de referência na mesma página.", icon: "layers" },
-  { title: "Visualize pizzas divididas com mais clareza", text: "Consulte referências de meio a meio, 3 sabores e 4 sabores sem se perder entre os setores.", icon: "sectors" },
-  { title: "Consulte do jeito que for mais prático", text: "Abra pelo celular durante a rotina ou imprima as páginas que quiser deixar por perto.", icon: "device" }
+export const summaryItems = [
+  { key: "fichas", title: "+100 Fichas de Montagem de Pizzas", text: "Dos sabores tradicionais às combinações com 2, 3 e 4 sabores em uma única pizza." },
+  { key: "camadas", title: "Ilustrações detalhadas de cada montagem", text: "Veja cada camada da pizza, os ingredientes utilizados e como distribuí-los sobre a massa." },
+  { key: "consulta", title: "Conteúdo organizado para consulta rápida", text: "Encontre o sabor que precisa sem perder tempo pesquisando ou tentando lembrar de cabeça." },
+  { key: "sequencia", title: "Explicações simples e diretas", text: "Entenda o que colocar primeiro, o que vem depois e como finalizar cada pizza." },
+  { key: "bancada", title: "Aplicação prática no dia a dia", text: "Consulte pelo celular ou imprima as fichas para ter sempre à mão na sua bancada." }
 ];
 export const faqs = [
   ["O que é o Atlas Visual do Pizzaiolo?", "É um material digital com +100 Mapas de Montagem de Pizzas. Cada mapa apresenta a pizza visualmente para facilitar a consulta dos componentes, da anatomia e da estrutura de montagem."],
