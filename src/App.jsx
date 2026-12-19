@@ -5,7 +5,7 @@ const demoPages = [
   ["01", "Capa do Atlas Visual do Pizzaiolo"], ["calabresa", "Calabresa"],
   ["mucarela", "Muçarela"], ["portuguesa", "Portuguesa"],
   ["margherita", "Margherita Brasileira"], ["napolitana", "Napolitana Brasileira"],
-  ["frango-catupiry", "Frango com Catupiry"], ["pepperoni", "Pepperoni"],
+  ["frango-catupiry", "Frango com Catupiry"], ["lombo-catupiry", "Lombo Canadense com Catupiry"],
   ["quatro-queijos", "Quatro Queijos"], ["chocolate", "Chocolate com granulado"],
 ].map(([file, title]) => ({ src: `/assets/carrossel/${file}.webp`, title }));
 const assets = new Set(Object.keys(import.meta.glob("/public/assets/**/*.{png,webp}")).map((p) => p.replace("/public", "")));
